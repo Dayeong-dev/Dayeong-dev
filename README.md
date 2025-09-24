@@ -22,7 +22,7 @@
 - **BNK Project 1** — Open AI를 활용한 은행상품판매를 위한 상품관리페이지 및 고객상품 안내페이지 개발 프로젝트<br/>
   https://github.com/Dayeong-dev/bnk-project-1  
 - **Green Bank** — 금융 상품별 Q&A 웹 사이트 개발 프로젝트<br/>
-  https://github.com/Dayeong-dev/green-bank  
+  https://github.com/Dayeong-dev/green_bank  
 - **NOL Project** — 놀이공원 온라인 티켓 예매 및 관리 시스템 개발 프로젝트<br/>
   https://github.com/Dayeong-dev/nol_project
 
