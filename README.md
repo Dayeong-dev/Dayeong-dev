@@ -3,7 +3,7 @@
 </p>
 
 <p align="center"><i>"작은 것에도 정성을 다한다."</i></p>
-<p align="center">안녕하세요. 프론트엔드부터 백엔드까지 조금씩 넓혀가는 개발자 윤다영 입니다.</p>
+<p align="center">안녕하세요. 프론트엔드부터 백엔드까지 성장하는 개발자 윤다영 입니다.</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Java-007396?logo=openjdk&logoColor=white" />
