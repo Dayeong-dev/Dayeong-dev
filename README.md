@@ -30,10 +30,10 @@
 
 ### 🗂️ Contribution Overview
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dayeong-dev&layout=compact&title_color=4CAF7D&border_color=E0E0E0" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Dayeong-dev&layout=compact&title_color=4CAF7D&border_color=E0E0E0" />
 </p>
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Dayeong-dev&title_color=4CAF7D&icon_color=4CAF7D&show_icons=true&rank_icon=github&border_color=E0E0E0" />
+  <img src="https://github-stats-extended.vercel.app/api?username=Dayeong-dev&title_color=4CAF7D&icon_color=4CAF7D&show_icons=true&rank_icon=github&border_color=E0E0E0" />
 </p>
 
 ---
